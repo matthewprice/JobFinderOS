@@ -209,8 +209,11 @@ The rule behind this is in Section 4.2. Short version: find a human first, apply
 ```
 /jobs-research <Company>   Business, funding, leadership, product, how they sell, open roles, an angle.
 /mark-profiler <Company>   A deeper evaluation for a real decision. Scored, with a verdict.
+/title-sample <term>       See how employers phrase a title in a small US sample.
 /title-audit               Reads live postings and tells you what your job is called right now.
 ```
+
+For a quick check, try `/title-sample engineer`. Only the term you type goes to The [Jobs API](https://thejobsapi.com/). The free sample contains 500 US jobs refreshed daily at midnight UTC. No key is needed. Mark shows up to ten examples without writing to your vault.
 
 ### When interviews start
 
